@@ -1,0 +1,23 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+
+# Jupyter
+.ipynb_checkments/
+
+# VS Code
+.vscode/
+
+# Distribuição e builds
+dist/
+build/
+*.egg-info/
