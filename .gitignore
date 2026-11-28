@@ -1,4 +1,4 @@
-# Ambientes virtuais
+﻿# Ambientes virtuais
 .venv/
 venv/
 env/
@@ -12,12 +12,13 @@ __pycache__/
 .coverage
 
 # Jupyter
-.ipynb_checkments/
+.ipynb_checkpoints/
 
 # VS Code
 .vscode/
 
-# Distribuição e builds
+# DistribuiÃ§Ã£o e builds
 dist/
 build/
 *.egg-info/
+
